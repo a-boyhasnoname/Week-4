@@ -1,7 +1,7 @@
 # Test script for the FastAPI prediction endpoints
 
 from fastapi.testclient import TestClient
-from src.app import app
+from app.py import app
 
 client = TestClient(app)
 
